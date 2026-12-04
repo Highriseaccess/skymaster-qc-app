@@ -1,5 +1,5 @@
-// Skymaster QC offline cache — version 26
-const CACHE='skymaster-qc-offline-v26';
+// Skymaster QC offline cache — version 27
+const CACHE='skymaster-qc-offline-v27';
 const FILES=['./','./index.html','./classic.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting()));
